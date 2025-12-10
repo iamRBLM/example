@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>דף שלום - Hello Page</title>
+    <style>
+      /* איפוס בסיסי להסרת שוליים וריפוד ברירת מחדל */
+      body,
+      html {
+        margin: 0;
+        padding: 0;
+        height: 100%; /* ממלא את גובה המסך */
+        font-family: "Arial", sans-serif; /* גופן כללי */
+        color: #333; /* צבע טקסט ראשי */
+        background-color: #f4f7f6; /* רקע בהיר ונעים */
+        display: flex; /* שימוש ב-Flexbox למרכוז */
+        justify-content: center; /* מרכוז אופקי */
+        align-items: center; /* מרכוז אנכי */
+        text-align: center; /* מרכוז הטקסט בתוך הדיב */
+        direction: rtl; /* כיווניות מימין לשמאל */
+      }
+
+      /* עיצוב המיכל המרכזי */
+      .container {
+        background-color: #ffffff; /* רקע לבן לתוכן */
+        padding: 40px 60px; /* ריפוד פנימי */
+        border-radius: 12px; /* פינות מעוגלות */
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1); /* צל עדין */
+        max-width: 80%; /* רוחב מירבי */
+        animation: fadeIn 1.5s ease-out; /* אנימציית הופעה */
+      }
+
+      /* עיצוב הכותרת */
+      h1 {
+        color: #4a90e2; /* כחול בהיר וידידותי */
+        font-size: 3em; /* גודל גדול */
+        margin-bottom: 10px;
+      }
+
+      /* עיצוב תת-כותרת / משפט משלים */
+      p {
+        font-size: 1.2em;
+        color: #666;
+        line-height: 1.5;
+      }
+
+      /* אנימציה להופעה חלקה של הדף */
+      @keyframes fadeIn {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>👋 שלום עולם! Hello World!</h1>
+      <p>
+        ברוכים הבאים לדף HTML המעוצב שלכם.<br />
+        עיצוב נקי ומינימליסטי להתחלה יפה.
+      </p>
+    </div>
+  </body>
+</html>
